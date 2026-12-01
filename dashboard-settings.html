@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Onest:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap&_v=20261201162250" rel="stylesheet">
+   <link rel="stylesheet" href="css/style.min.css?_v=20261201162250">
+   <link rel="stylesheet" href="files/custom-select/style.css?_v=20261201162250">
+   <link rel="stylesheet" href="files/tabs/style.css?_v=20261201162250">
+   <title>Dashboard: Settings</title>
+</head>
+<body>
+   <div class="wrapper">
+      <header class="header">
+   <div class="header__wrapper lock-padding">
+      <div class="n_container">
+         <div class="header__content">
+            <div class="header__left">
+               <div class="header__wrapLogo">
+                  <a href="/" class="header__blockLogo">
+                     <img src="images/svg/logo.svg" alt="">
+                  </a>
+               </div>
+            </div>
+            <div class="header__right">
+               <div id="header-container" class="header-container">
+                  <div class="header__menu menu">
+                     <div class="menu__body">
+                        <nav class="menu-topmenu-container">
+                           <ul class="menu__list">
+                              <li class="menu-item current-menu-item current_page_item">
+                                 <a href="#">Home</a>
+                              </li>
+                              <li class="menu-item">
+                                 <a href="#">massage</a>
+                              </li>
+                              <li class="menu-item">
+                                 <a href="#">BDSM</a>
+                              </li>
+                              <li class="menu-item">
+                                 <a href="#">tRANSEX</a>
+                              </li>
+                              <li class="menu-item">
+                                 <a href="#">CONTACT US</a>
+                              </li>
+                           </ul>
+                        </nav>
+                     </div>
+                  </div>
+               </div>
+               <div data-da="menu__body, 0, 1200" class="header__wrap-link-account-and-languages hidden">
+                  <div data-da="menu__body, last, 1200" class="header__wrap-add-and-login-links hidden">
+                     <a href="#" class="header__add"><span>+</span> Add a free profile</a>
+                     <a href="#login" class="header__login popup-link">Log in</a>
+                  </div>
+                  <ul class="header__languages">
+                     <li><a href="/ua">UA</a></li>
+                     <li><a href="/RU">RU</a></li>
+                     <li class="active"><a href="/en">EN</a></li>
+                  </ul>
+               </div>
+               <div id="burger" class="menu__icon">
+                  <span></span>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</header>
+      <main class="main page-dashboard">
+         <div class="n_container">
+            <div class="page-home__items">
+               <aside class="page-home__sidebar">
+                  <nav class="page-dashboard__nav">
+                     <ul class="page-dashboard__menu">
+                        <li class="dashboard"><a href="dashboard.html">Dashboard</a></li>
+                        <li class="new-add"><a href="dashboard-new-add.html">New add</a></li>
+                        <li class="support"><a href="dashboard-support.html">Support</a></li>
+                        <li class="balance"><a href="#">Balance</a> <span>0,00</span></li>
+                        <li class="settings active"><a href="dashboard-settings.html">Settings</a></li>
+                        <li class="to-site"><a href="/">To the site</a></li>
+                        <li class="log-out"><a href="/">Log out</a></li>
+                     </ul>
+                  </nav>
+               </aside>
+               <div class="page-home__content">
+                  <div class="wrap-posts">
+                     <h1 class="page-dashboard__title">Settings</h1>
+                     <form>
+                        <section class="page-dashboard__section-group">
+                           <h2 class="page-dashboard__section-group--title">Edit your account</h2>
+                           <div class="page-dashboard__columns edit-account">
+                              <div class="page-dashboard__column">
+                                 <label>Your language</label>
+                                 <div class="posts__head--block-select js-linked-to-visual-appearance">
+                                    <select>
+                                       <option value="" selected>English</option>
+                                       <option value="">test val 1</option>
+                                       <option value="">test val 2</option>
+                                       <option value="">test val 3</option>
+                                       <option value="">test val 4</option>
+                                       <option value="">test val 5</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <div class="page-dashboard__column-wrap-checkbox">
+                                    <p>Your Status:</p>
+                                    <label class="custom-checkbox">
+                                       <input type="checkbox" class="custom-checkbox__input" checked>
+                                       <span class="custom-checkbox__box"></span>
+                                       <span class="custom-checkbox__text">Independent</span>
+                                    </label>
+                                    <label class="custom-checkbox">
+                                       <input type="checkbox" class="custom-checkbox__input">
+                                       <span class="custom-checkbox__box"></span>
+                                       <span class="custom-checkbox__text">Agency</span>
+                                    </label>
+                                 </div>
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Full name</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Phone Number</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>E-mail</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Phone Number (Private) - Optional</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Country (Private) - Optional</label>
+                                 <div class="posts__head--block-select js-linked-to-visual-appearance">
+                                    <select>
+                                       <option value="" selected>France</option>
+                                       <option value="">test val 1</option>
+                                       <option value="">test val 2</option>
+                                       <option value="">test val 3</option>
+                                       <option value="">test val 4</option>
+                                       <option value="">test val 5</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Address (Private) - Optional</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>TVA Number (Private) Optional</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column only-checkbox">
+                                 <label class="custom-checkbox">
+                                    <input type="checkbox" class="custom-checkbox__input" checked>
+                                    <span class="custom-checkbox__box"></span>
+                                    <span class="custom-checkbox__text">Keep me posted on what's news</span>
+                                 </label>
+                              </div>
+                              <div class="page-dashboard__column full">
+                                 <button type="submit" class="page-dashboard__submit">Edit my account</button>
+                              </div>
+                           </div>
+                        </section>
+                     </form>
+                     <form>
+                        <section class="page-dashboard__section-group">
+                           <h2 class="page-dashboard__section-group--title">Edit your password</h2>
+                           <div class="page-dashboard__columns edit-account password">
+                              <div class="page-dashboard__column">
+                                 <label>Old password*</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Password*</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column">
+                                 <label>Confirm password*</label>
+                                 <input type="text">
+                              </div>
+                              <div class="page-dashboard__column full">
+                                 <button type="submit" class="page-dashboard__submit">Edit my password</button>
+                              </div>
+                           </div>
+                        </section>
+                     </form>
+                  </div>
+               </div>
+               <div class="page-home__right-sidebar">
+                  <div class="page-home__right-sidebar--block-image">
+                     <img src="images/page-home-right-sidebar-img.png" alt="">
+                     <img class="page-home__right-sidebar--overlay bottom" src="images/page-home-right-sidebar-overlay-bottom.png" alt="">
+                     <img class="page-home__right-sidebar--overlay top" src="images/page-home-right-sidebar-overlay-top.png" alt="">
+                  </div>
+               </div>
+            </div>
+         </div>
+      </main>
+      <footer class="footer">
+   <div class="n_container">
+      <div class="footer__content">
+         <a href="/" class="footer__logo">
+            <img src="images/svg/footer-logo.svg" alt="">
+         </a>
+         <p class="footer__copyright">Copyright © 2005 - 2026 TOP Models. All rights reserved</p>
+      </div>
+   </div>
+</footer>
+
+<div id="18plus" class="popup popup-18-plus">
+   <div class="popup__body">
+      <div class="popup__content">
+         <!--<a href="" class="popup__close close-popup">X</a>-->
+         <p class="popup-18-plus__number">18+</p>
+         <p class="popup-18-plus__text">Please confirm that you are over 18, or leave the site. This site uses cookies solely for traffic analysis.</p>
+         <div class="popup-18-plus__buttons">
+            <a id="18no" href="/" class="no">No, I'm under 18</a>
+            <a id="18yes" href="" class="yes close-popup">Yes, I'm over 18</a>
+         </div>
+         <a href="#" class="popup-18-plus__terms-and-conditions">Terms and Conditions</a>
+      </div>
+   </div>
+</div>
+
+<div id="login" class="popup popup-login">
+   <div class="popup__body">
+      <div class="popup__content">
+         <!--<a href="" class="popup__close close-popup">X</a>-->
+         <h2 class="popup-login__title">Log in</h2>
+         <form class="popup-login-and-register">
+            <div class="popup-login-and-register__wrap-field">
+               <label>E-mail address</label>
+               <input type="text" placeholder="E-mail">
+            </div>
+            <div class="popup-login-and-register__wrap-field">
+               <label>Password</label>
+               <input type="text" placeholder="Password">
+            </div>
+            <button class="popup-login-and-register__submit">Log in</button>
+         </form>
+         <a href="#" class="popup-login-and-register__forgot-your-password">Forgot your password?</a>
+         <a href="#register" class="popup-login-and-register__register popup-link">Create an account</a>
+      </div>
+   </div>
+</div>
+
+<div id="register" class="popup popup-register">
+   <div class="popup__body">
+      <div class="popup__content">
+         <!--<a href="" class="popup__close close-popup">X</a>-->
+         <h2 class="popup-register__title">Create an account</h2>
+         <form class="popup-login-and-register">
+            <div class="popup-login-and-register__wrap-field">
+               <label>Your language</label>
+               <input type="text" placeholder="English">
+            </div>
+            <div class="popup-login-and-register__wrap-field">
+               <label>First and last name</label>
+               <input type="text" placeholder="Your Name">
+            </div>
+            <div class="popup-login-and-register__wrap-fields">
+               <div class="popup-login-and-register__wrap-field">
+                  <label>Password</label>
+                  <input type="text" placeholder="Password">
+               </div>
+               <div class="popup-login-and-register__wrap-field">
+                  <label>Re-enter the password</label>
+                  <input type="text" placeholder="Password">
+               </div>
+            </div>
+            <div class="popup-login-and-register__wrap-field">
+               <label>E-mail</label>
+               <input type="text" placeholder="E-mail">
+            </div>
+            <div class="popup-login-and-register__wrap-field">
+               <label>Phone (optional)</label>
+               <input type="text" placeholder="Phone">
+            </div>
+            <label class="custom-checkbox popup-login-and-register-checkbox">
+               <input type="checkbox" class="custom-checkbox__input" checked>
+               <span class="custom-checkbox__box"></span>
+               <span class="custom-checkbox__text">Keep me updated on current events</span>
+            </label>
+            <button class="popup-login-and-register__submit">Register</button>
+         </form>
+         <p class="popup-login-and-register__text-under-form">By creating an account, you agree <br>to the Terms of Use and <a href="#">Privacy Policy</a>.</p>
+      </div>
+   </div>
+</div>
+
+<script src="files/js/cookie-for-popup.js?_v=20261201162250" defer></script>
+   </div>
+   <script src="js/script.min.js?_v=20261201162250"></script>
+   <script src="files/custom-select/script.js?_v=20261201162250"></script>
+</body>
+</html>

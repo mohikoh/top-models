@@ -3338,6 +3338,57 @@ body._touch .header .menu__list > li._active .menu__arrow {
   padding-top: 12px;
 }
 
+.page-dashboard__columns.edit-account {
+  gap: 26px 50px;
+  max-width: 100%;
+  margin-top: 20px;
+}
+
+.page-dashboard__columns.edit-account.password {
+  gap: 16px 0;
+  max-width: 374px;
+}
+
+.page-dashboard__columns.edit-account.password .page-dashboard__column {
+  width: 100%;
+}
+
+.page-dashboard__columns.edit-account.password .page-dashboard__column .page-dashboard__submit {
+  margin-top: 30px;
+}
+
+.page-dashboard__columns.edit-account .page-dashboard__column {
+  width: calc(50% - 25px);
+}
+
+.page-dashboard__columns.edit-account .page-dashboard__column label {
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+.page-dashboard__columns.edit-account .page-dashboard__column .page-dashboard__column-wrap-checkbox {
+  height: auto;
+  margin-top: -41px;
+}
+
+.page-dashboard__columns.edit-account .page-dashboard__column.only-checkbox .custom-checkbox {
+  margin-top: -33px;
+}
+
+.page-dashboard__columns.edit-account .page-dashboard__column .page-dashboard__column-wrap-checkbox p {
+  color: #000;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: normal;
+  margin: -1px 6px 1px 0;
+}
+
+.page-dashboard__columns.edit-account .page-dashboard__submit {
+  margin-bottom: 10px;
+  margin-top: 5px;
+}
+
 .page-dashboard__column:nth-child(even) {
   width: calc(51% - 13px);
 }
@@ -4261,6 +4312,14 @@ pre {
 
   .page-dashboard__photos-item:nth-child(2) {
     padding-left: 0;
+  }
+
+  .page-dashboard__columns.edit-account {
+    gap: 26px 30px;
+  }
+
+  .page-dashboard__columns.edit-account .page-dashboard__column {
+    width: calc(50% - 15px);
   }
 
   .page-dashboard__column-wrap-checkbox {
@@ -5461,6 +5520,32 @@ pre {
     padding-top: 0;
   }
 
+  .page-dashboard__columns.edit-account {
+    gap: 22px 0;
+  }
+
+  .page-dashboard__columns.edit-account.password {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .page-dashboard__columns.edit-account .page-dashboard__column {
+    width: 100%;
+  }
+
+  .page-dashboard__columns.edit-account .page-dashboard__column .page-dashboard__column-wrap-checkbox {
+    margin-top: 0;
+  }
+
+  .page-dashboard__columns.edit-account .page-dashboard__column.only-checkbox .custom-checkbox {
+    margin-top: 0;
+  }
+
+  .page-dashboard__columns.edit-account .page-dashboard__submit {
+    margin-bottom: 24px;
+    margin-top: 11px;
+  }
+
   .page-dashboard__column .custom-checkbox__text {
     position: relative;
     top: 3px;
@@ -5697,6 +5782,18 @@ pre {
 
   .post__model-info-list:not(.services) {
     max-width: 273px;
+  }
+}
+
+@media screen and (max-width: 460.98px) {
+  .page-dashboard__columns.edit-account .page-dashboard__column .page-dashboard__column-wrap-checkbox p {
+    font-size: 16px;
+    margin: -9px 0 -1px 0;
+    width: 100%;
+  }
+
+  .page-dashboard__columns.edit-account .page-dashboard__submit {
+    width: 100%;
   }
 }
 
