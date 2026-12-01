@@ -76,6 +76,17 @@
 	top: calc(100% - 5px);
 	width: 100%;
 	z-index: 100;
+
+	max-height: 166px;
+	overflow-y: auto;
+	overflow-x: hidden;
+	&::-webkit-scrollbar {
+		background-color: #F8F9FA;
+		width: 3px;
+	}
+	&::-webkit-scrollbar-thumb {
+		background-color: #e6e6e6;
+	}
 }
 .js-linked-to-visual-appearance .custom-select._active .custom-select__list {
 	display: block;
