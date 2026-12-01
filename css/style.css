@@ -1554,6 +1554,7 @@ body._touch .header .menu__list > li._active .menu__arrow {
 }
 
 .page-home__content {
+  overflow: hidden;
   padding-left: 20px;
   width: calc(100% - 474px - 436px);
 }
@@ -2925,7 +2926,6 @@ body._touch .header .menu__list > li._active .menu__arrow {
   margin-top: 20px;
   padding: 17px 27px 26px;
   position: relative;
-  overflow: hidden;
 }
 
 .page-dashboard__section-group--title {
@@ -3093,7 +3093,7 @@ body._touch .header .menu__list > li._active .menu__arrow {
 }
 
 .page-dashboard__list-checkboxs .custom-checkbox__box {
-  margin: -4px 0 0 -39px;
+  margin: 0 0 0 -39px;
 }
 
 .page-dashboard__list-checkboxs .custom-checkbox__text {
@@ -3360,10 +3360,6 @@ body._touch .header .menu__list > li._active .menu__arrow {
   height: 40px;
   margin-top: auto;
   padding-top: 5px;
-}
-
-.page-dashboard__column-wrap-checkbox .custom-checkbox__box {
-  margin-top: -2px;
 }
 
 .page-dashboard__column label {
@@ -5157,15 +5153,6 @@ pre {
     row-gap: 26px;
   }
 
-  .page-dashboard__list-checkboxs .custom-checkbox__box {
-    margin-top: 0;
-  }
-
-  .page-dashboard__list-checkboxs .custom-checkbox__text {
-    position: relative;
-    top: 5px;
-  }
-
   .page-dashboard__tariff--items {
     row-gap: 7px;
     margin-top: 21px;
@@ -5230,7 +5217,7 @@ pre {
   }
 
   .page-dashboard__column-wrap-checkbox .custom-checkbox__box {
-    margin-top: 1px;
+    margin-top: 3px;
   }
 
   .page-dashboard__section-bottom {
