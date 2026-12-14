@@ -1,0 +1,27 @@
+.js-clamp__text{
+    display:-webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:var(--clamp-lines);
+    overflow:hidden;
+}
+.js-clamp__text > :last-child{margin-bottom:0;}
+.js-clamp.is-expanded .js-clamp__text{
+    display:block;
+    -webkit-line-clamp:unset;
+}
+.js-clamp__btn {
+	background: none !important;
+    display:none;
+    margin-top:10px;
+    padding:0;
+    border:0;
+    background:none;
+    color:#fff;
+    font-weight:700;
+    cursor:pointer;
+	text-decoration: none !important;
+}
+.js-clamp.is-clampable .js-clamp__btn{display:inline-block;}
+.js-clamp__btn:hover{text-decoration:underline;}
+.js-clamp .js-clamp__btn{display:none !important;}
+.js-clamp.is-clampable .js-clamp__btn{display:inline-block !important;}
